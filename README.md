@@ -18,7 +18,7 @@ Vengo del diseño de espacios (interiorismo y experiencias efímeras) y ahora co
 
 - 🎓 Bootcamp Front-End Development · IT Academy, Barcelona Activa
 - 📍 Barcelona
-- 🔭 Buscando mi primera oportunidad como **Junior Front-End / UX-UI Developer**
+- 🔭 Buscando mi primera oportunidad como **Junior Front-End Developer / UX-UI Designer**
 
 ## Proyectos destacados
 
