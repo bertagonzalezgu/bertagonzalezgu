@@ -4,7 +4,7 @@
 
 **Visual & Digital Product Designer · Front-End Developer**
 
-De Figma a componente en producción.
+Del diseño a producción.
 
 [Portfolio](https://berta-gonzalez-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/berta-gonzalez-guell/) · [Email](mailto:berta.gonzalez99@gmail.com)
 
